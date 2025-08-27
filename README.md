@@ -1,72 +1,107 @@
+# 🚀 Pulse Admin
 
-## Project info
+Pulse Admin is a modern and responsive **Admin Dashboard Template** built with **React, TypeScript, and Tailwind CSS**.
+It comes with elegant UI components powered by **Radix UI** and **shadcn/ui**, a smooth developer experience using **Vite**, and advanced features such as dark mode, charts, multi-language support, animations, and more.
 
-**URL**: https://lovable.dev/projects/bb703b4a-0d79-4728-af2b-4b301742df7f
+This project is designed for developers who need a **clean, scalable, and customizable** admin template for SaaS products, dashboards, or internal tools.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## ✨ Features
 
-**Use Lovable**
+* 🌙 **Dark Mode** — Built-in theme switcher using `next-themes`.
+* 📊 **Charts & Analytics** — Interactive charts powered by `recharts` to visualize data.
+* 🌍 **Multi-language Support** — Internationalization with `i18next` and `react-i18next`.
+* ⏰ **Timezone Ready** — Handle dates and timezones using `dayjs`.
+* 🎞️ **Smooth Animations** — Framer Motion–like transitions using `motion` and `tailwindcss-animate`.
+* 📱 **Responsive Design** — Optimized for mobile, tablet, and desktop screens.
+* 🧩 **UI Components** — Pre-built, accessible components (buttons, modals, tabs, forms, tooltips, etc.) from `shadcn/ui` + Radix UI.
+* ⚡ **Fast Development** — Powered by Vite for instant HMR and blazing-fast builds.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/bb703b4a-0d79-4728-af2b-4b301742df7f) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 📂 Available Pages
 
-**Use your preferred IDE**
+* **Home** — Overview dashboard with KPIs and quick insights.
+* **Users** — Manage users with list and detail view.
+* **Data** — Display and manage tabular data.
+* **Analytics** — Visualize metrics and statistics with charts.
+* **Settings** — Manage profile, preferences, and theme.
+* **Not Found (404)** — Friendly error page for unknown routes.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🛠️ Tech Stack
 
-Follow these steps:
+* **Framework**: [React](https://react.dev/) + [Vite](https://vitejs.dev/)
+* **Language**: [TypeScript](https://www.typescriptlang.org/)
+* **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+* **UI Library**: [shadcn/ui](https://ui.shadcn.com/) + [Radix UI](https://www.radix-ui.com/)
+* **Data Fetching**: [React Query](https://tanstack.com/query)
+* **Forms & Validation**: [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
+* **Charts**: [Recharts](https://recharts.org/)
+* **Date & Time**: [Day.js](https://day.js.org/)
+* **i18n**: [i18next](https://www.i18next.com/)
+* **Icons**: [Lucide React](https://lucide.dev/)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 🚀 Getting Started
 
-# Step 3: Install the necessary dependencies.
-npm i
+This project runs on **port 8080** by default.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/yourusername/pulse-admin.git
+cd pulse-admin
 ```
 
-**Edit a file directly in GitHub**
+### 2. Install Dependencies
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm install
+# or
+yarn install
+```
 
-**Use GitHub Codespaces**
+### 3. Run Development Server
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```bash
+npm run dev -- --port=8080
+```
 
-## What technologies are used for this project?
+### 4. Build for Production
 
-This project is built with:
+```bash
+npm run build
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### 5. Preview Production Build
 
-## How can I deploy this project?
+```bash
+npm run preview -- --port=8080
+```
 
-Simply open [Lovable](https://lovable.dev/projects/bb703b4a-0d79-4728-af2b-4b301742df7f) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## 📸 Preview
 
-Yes, you can!
+(Add preview images or GIFs of your dashboard here)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+![Dashboard Preview](img_1.png)
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
+You are free to use and modify it for personal or commercial projects.
+
+---
+
+## 🙌 Contribution
+
+Contributions are welcome!
+Feel free to fork this repo, open issues, or submit pull requests to help improve **Pulse Admin**.
